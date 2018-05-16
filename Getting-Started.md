@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Dependencies
 
 These dependencies are already included within the `requirements.txt` file. There's no need to install them manually.
