@@ -1,1 +1,3 @@
-Welcome to the drf-example wiki!
+# drf-example
+
+This project is intended to showcase the capabilities of the Django REST Framework.
